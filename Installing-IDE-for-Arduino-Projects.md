@@ -5,7 +5,7 @@ Fortunately, the classic IDE comes with the AVR core already pre-installed. This
 
 In this tutorial, we will simply show how to select the right board, choose the right port, and how to upload the classic blink example to our board, a simple program that makes your LED blink every second.
 
-You can download the editor from [our software page](https://www.arduino.cc/en/software).
+You can download the editor from [Arduino's software page](https://www.arduino.cc/en/software).
 
 Boards using the AVR core
 Arduino UNO R3
