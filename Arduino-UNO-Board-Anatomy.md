@@ -63,3 +63,4 @@ The following table describes the pins of the ICSP Connector.
 | RESET| Reset (Active LOW) |
 | GND | Ground |
 
+There is also a similar ICSP connector known as ICSP1 associated with the ATmega16U Microcontroller. For more information on this connector, take a look at the Arduino UNO Pinout image.
