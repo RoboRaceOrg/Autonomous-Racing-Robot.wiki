@@ -64,3 +64,12 @@ The following table describes the pins of the ICSP Connector.
 | GND | Ground |
 
 There is also a similar ICSP connector known as ICSP1 associated with the ATmega16U Microcontroller. For more information on this connector, take a look at the Arduino UNO Pinout image.
+
+# Arduino UNO Board Layout
+
+The following image shows the layout of a typical Arduino UNO board. All the components are placed on the top side of the PCB.
+
+![Arduino-UNO-Board-Layout](https://github.com/RoboRaceOrg/Autonomous-Racing-Robot/assets/139197095/df65ee3f-5760-433e-8761-dd4d84e5ca91)
+
+As you can notice, there is a Type-B USB connector on the left short edge of the board, which is used for powering on the board as well as programming the Microcontroller. There is also a 2.1 mm DC jack to provide external power supply.
+
