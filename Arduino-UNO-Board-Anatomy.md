@@ -52,3 +52,10 @@ The following image shows the complete pinout of Arduino UNO Board.
 | 30| A3       | Analog Input 3   | Digital IO Pin 17        |
 | 31| A4       | Analog Input 4	   | Digital IO Pin 18 I2C (SDA)        |
 | 32| A5       | Analog Input 5	   | Digital IO Pin 19 I2C (SCL)        |
+
+The following table describes the pins of the ICSP Connector.
+
+|||
+|||
+|||
+
