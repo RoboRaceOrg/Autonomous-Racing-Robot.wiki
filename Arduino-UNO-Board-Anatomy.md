@@ -38,10 +38,10 @@ The following image shows the complete pinout of Arduino UNO Board.
 | 16| AREF       | Analog Reference   |          |
 | 17| SDA / D18       | Digital IO Pin 18	   | I2C Data Pin        |
 | 18| SCL / D19       | Digital IO Pin 19	   | I2C Clock Pin        |
-| 19| NC     | Not Connected   | Text        |
+| 19| NC     | Not Connected   |         |
 | 20| IOREF       | Voltage Reference	   |          |
 | 21| RESET       | Reset (Active LOW)   |          |
-| 22| 3V3       | Power   | Text        |
+| 22| 3V3       | Power   |         |
 | 23| 5V	       | +5V Output from regulator or +5V regulated Input   |          |
 | 24| GND       | Ground   |  |
 | 25| GND       | Ground   |  |
