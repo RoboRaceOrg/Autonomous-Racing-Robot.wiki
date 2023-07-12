@@ -20,20 +20,35 @@ The following image shows the complete pinout of Arduino UNO Board.
 
 | Pin Number | Pin Name | Description | Alternative Functions|
 | ----------- | ----------- | ----------- | ----------- |
-| 1           | Title       | Paragraph   | Text        |
-| 2| Title       | Paragraph   | Text        |
-| 3| Title       | Paragraph   | Text        |
-| 4| Title       | Paragraph   | Text        |
-| 5| Title       | Paragraph   | Text        |
-| 6| Title       | Paragraph   | Text        |
-| 7| Title       | Paragraph   | Text        |
-| 8| Title       | Paragraph   | Text        |
-| 9| Title       | Paragraph   | Text        |
-| 10| Title       | Paragraph   | Text        |
-| 11| Title       | Paragraph   | Text        |
-| 11| Title       | Paragraph   | Text        |
-| 11| Title       | Paragraph   | Text        |
-| 11| Title       | Paragraph   | Text        |
-| 11| Title       | Paragraph   | Text        |
-| 11| Title       | Paragraph   | Text        |
-
+| 1|  RX / D0          |  Digital IO Pin 0 Serial RX Pin  | Generally used as RX        |
+| 2| TX / D1       | Digital IO Pin 1 Serial TX Pin  | Generally used as TX        |
+| 3| D2       |  Digital IO Pin 2   | Text        |
+| 4| D3       |	 Digital IO Pin 3  | Timer (OC2B)        |
+| 5| D4       |  Digital IO Pin 4		   | Timer (T0/XCK)        |
+| 6| D5       |  Digital IO Pin 5   | Timer (OC0B/T1)        |
+| 7| D6       |	 Digital IO Pin 6  | Text        |
+| 8| D7       |  Digital IO Pin 7  | Text        |
+| 9| D8       |   Digital IO Pin 8  | Timer (CLK0/ICP1)        |
+| 10| D9       |  Digital IO Pin 9	   | Timer (OC1A)        |
+| 11| D10       | Digital IO Pin 10	   | Timer (OC1B)        |
+| 12| D11       | Digital IO Pin 11   | SPI (MOSI) Timer (OC2A)        |
+| 13| D12      |  Digital IO Pin 12  | SPI (MISO)        |
+| 14| D13       | Digital IO Pin 13   | SPI (SCK)        |
+| 15| GND       | Ground   | Text        |
+| 16| AREF       | Analog Reference   | Text        |
+| 17| SDA / D18       | Digital IO Pin 18	   | I2C Data Pin        |
+| 18| SCL / D19       | Digital IO Pin 19	   | I2C Clock Pin        |
+| 19| NC     | Not Connected   | Text        |
+| 20| IOREF       | Voltage Reference	   | Text        |
+| 21| RESET       | Reset (Active LOW)   | Text        |
+| 22| 3V3       | Power   | Text        |
+| 23| 5V	       | +5V Output from regulator or +5V regulated Input   | Text        |
+| 24| GND       | Ground   | Text        |
+| 25| GND       | Ground   | Text        |
+| 26| VIN       | Unregulated Supply   | Text        |
+| 27| A0       | Analog Input 0   | Digital IO Pin 14        |
+| 28| A1       | Analog Input 1   | Digital IO Pin 15        |
+| 29| A2       | Analog Input 2	   | Digital IO Pin 16        |
+| 30| A3       | Analog Input 3   | Digital IO Pin 17        |
+| 31| A4       | Analog Input 4	   | Digital IO Pin 18 I2C (SDA)        |
+| 32| A5       | Analog Input 5	   | Digital IO Pin 19 I2C (SCL)        |
