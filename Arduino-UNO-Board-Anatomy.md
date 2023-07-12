@@ -12,3 +12,9 @@ Arduino boards senses the environment by receiving inputs from many sensors, and
 1. TX and RX LEDs These LEDs indicate communication between your Arduino and your computer. Expect them to flicker rapidly during sketch upload as well as during serial communication. Useful for debugging.
 1. USB port Used for powering your Arduino UNO, uploading your sketches to your Arduino, and for communicating with your Arduino sketch (via Serial. println() etc.).
 1. Reset button Resets the ATmega microcontroller.
+
+# Arduino UNO Pinout
+The following image shows the complete pinout of Arduino UNO Board.
+![High-Res-Arduino-UNO-Pinout](https://github.com/RoboRaceOrg/Autonomous-Racing-Robot/assets/139197095/9420b63a-5dd5-4c48-9a9d-3762ccf4fce7)
+
+
