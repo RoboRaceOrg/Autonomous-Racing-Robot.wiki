@@ -22,12 +22,12 @@ The following image shows the complete pinout of Arduino UNO Board.
 | ----------- | ----------- | ----------- | ----------- |
 | 1|  RX / D0          |  Digital IO Pin 0 Serial RX Pin  | Generally used as RX        |
 | 2| TX / D1       | Digital IO Pin 1 Serial TX Pin  | Generally used as TX        |
-| 3| D2       |  Digital IO Pin 2   | Text        |
+| 3| D2       |  Digital IO Pin 2   |          |
 | 4| D3       |	 Digital IO Pin 3  | Timer (OC2B)        |
 | 5| D4       |  Digital IO Pin 4		   | Timer (T0/XCK)        |
 | 6| D5       |  Digital IO Pin 5   | Timer (OC0B/T1)        |
-| 7| D6       |	 Digital IO Pin 6  | Text        |
-| 8| D7       |  Digital IO Pin 7  | Text        |
+| 7| D6       |	 Digital IO Pin 6  |          |
+| 8| D7       |  Digital IO Pin 7  |          |
 | 9| D8       |   Digital IO Pin 8  | Timer (CLK0/ICP1)        |
 | 10| D9       |  Digital IO Pin 9	   | Timer (OC1A)        |
 | 11| D10       | Digital IO Pin 10	   | Timer (OC1B)        |
@@ -35,17 +35,17 @@ The following image shows the complete pinout of Arduino UNO Board.
 | 13| D12      |  Digital IO Pin 12  | SPI (MISO)        |
 | 14| D13       | Digital IO Pin 13   | SPI (SCK)        |
 | 15| GND       | Ground   | Text        |
-| 16| AREF       | Analog Reference   | Text        |
+| 16| AREF       | Analog Reference   |          |
 | 17| SDA / D18       | Digital IO Pin 18	   | I2C Data Pin        |
 | 18| SCL / D19       | Digital IO Pin 19	   | I2C Clock Pin        |
 | 19| NC     | Not Connected   | Text        |
-| 20| IOREF       | Voltage Reference	   | Text        |
-| 21| RESET       | Reset (Active LOW)   | Text        |
+| 20| IOREF       | Voltage Reference	   |          |
+| 21| RESET       | Reset (Active LOW)   |          |
 | 22| 3V3       | Power   | Text        |
-| 23| 5V	       | +5V Output from regulator or +5V regulated Input   | Text        |
-| 24| GND       | Ground   | Text        |
-| 25| GND       | Ground   | Text        |
-| 26| VIN       | Unregulated Supply   | Text        |
+| 23| 5V	       | +5V Output from regulator or +5V regulated Input   |          |
+| 24| GND       | Ground   |  |
+| 25| GND       | Ground   |  |
+| 26| VIN       | Unregulated Supply   |          |
 | 27| A0       | Analog Input 0   | Digital IO Pin 14        |
 | 28| A1       | Analog Input 1   | Digital IO Pin 15        |
 | 29| A2       | Analog Input 2	   | Digital IO Pin 16        |
