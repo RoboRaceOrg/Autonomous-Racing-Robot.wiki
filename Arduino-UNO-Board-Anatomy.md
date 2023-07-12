@@ -18,3 +18,17 @@ The following image shows the complete pinout of Arduino UNO Board.
 ![High-Res-Arduino-UNO-Pinout](https://github.com/RoboRaceOrg/Autonomous-Racing-Robot/assets/139197095/9420b63a-5dd5-4c48-9a9d-3762ccf4fce7)
 
 
+| Pin Number | Pin Name | Description | Alternative Functions|
+| ----------- | ----------- | ----------- | ----------- |
+| Header      | Title       | Paragraph   | Text        |
+| Header      | Title       | Paragraph   | Text        |
+| Header      | Title       | Paragraph   | Text        |
+| Header      | Title       | Paragraph   | Text        |
+| Header      | Title       | Paragraph   | Text        |
+| Header      | Title       | Paragraph   | Text        |
+| Header      | Title       | Paragraph   | Text        |
+| Header      | Title       | Paragraph   | Text        |
+| Header      | Title       | Paragraph   | Text        |
+| Header      | Title       | Paragraph   | Text        |
+| Header      | Title       | Paragraph   | Text        |
+
