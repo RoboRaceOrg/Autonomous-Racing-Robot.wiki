@@ -78,3 +78,45 @@ There are a couple of ways in which you can power the UNO board. The first and e
 
 You can also supply the unregulated supply through the 2.1mm DC Jack, in which case, you can access the supplied voltage through the VIN Pin.
 
+
+
+## Communication Interfaces are available on Arduino UNO
+Arduino UNO supports three different types of communication interfaces. They are:
+
+* Serial
+* I2C or I2C
+* SPI
+
+The most common communication interface in the Arduino universe is the Serial Communication. In fact, the Arduino boards (UNO or Nano or Mega) are programmed using the serial communication.
+
+Digital IO pins 0 and 1 are used as Serial RX and TX pins to receive and transmit serial data. These pins are connected to the serial pins of the on-board USB to Serial Converter IC.
+
+Analog Input Pins A4 and A5 have alternative functions. They can be configured as SDA (A4) and SCL (A5) to support I2C or I2C or Two Wire Interface (TWI) communication.
+
+The final communication interface is the SPI. Digital IO Pins 10, 11 12 and 13 can be configured as SPI pins SS, MOSI, MISO and SCK respectively.
+
+## Types of Memory Available to Arduino UNO
+
+e are three different memories available in ATmega328P. They are:
+
+* 32 KB of Flash Memory
+* 2 KB of SRAM
+* 1 KB of EEPROM
+* 0.5 KB of the Flash Memory is used by the bootloader code.
+
+
+## Programmable Input and Output Pins of Arduino UNO
+
+Of the 32 pins available on the UNO board, 22 pins are associated with input and output. In that 14 pins (D0 to D13) are true digital IO pins, which can be configured as per you application using pinMode(), digitalWrite() and digitalRead() functions.
+
+All these Digital IO pins are capable of sourcing or sinking 20mA of current (maximum 40mA is allowed). An additional feature of the Digital IO pins is the availability of internal pull-up resistor (which is not connected by default).
+
+The value of the internal pull-up resistor will be in the range of 20KΩ to 50KΩ.
+
+There are also 6 Analog Input Pins (A0 to A5). All the analog input pins provide a 10-bit resolution ADC feature, which can be read using analogRead() function.
+
+An important point about Analog Input pins is that they can be configured as Digital IO pins, if required.
+
+Digital IO pins 3, 5, 6, 9, 10 and 11 are capable of producing 8-bit [PWM Signals](arduino-pwm). You can use analogWrite() function for this.
+
+
