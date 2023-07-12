@@ -1,3 +1,7 @@
+# Download the Arduino Software (IDE) for Windows
+
+This document explains how to install the Arduino Software (IDE) on Windows machines.
+
 Get the latest version from the [download page](https://www.arduino.cc/en/Main/Software). You can choose between the Installer (.exe) and the Zip packages. We suggest you use the first one that installs directly everything you need to use the Arduino Software (IDE), including the drivers. With the Zip package you need to install the drivers manually. The Zip file is also useful if you want to create a [portable installation](https://arduino.cc/en/Guide/PortableIDE).
 
 When the download finishes, proceed with the installation and please allow the driver installation process when you get a warning from the operating system.
