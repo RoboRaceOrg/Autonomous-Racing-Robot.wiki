@@ -24,6 +24,8 @@ List of all boards using the AVR core.
 First, we need to download the Arduino IDE, which can be done from the [software page](https://www.arduino.cc/en/software).
 
 Install the Arduino IDE on your local machine.
+* [Linux](Arduino-IDE-1-Installation-(Linux))
+* [Windows](Arduino-IDE-1-Installation-(Windows))
 
 Open the Arduino IDE.
 
