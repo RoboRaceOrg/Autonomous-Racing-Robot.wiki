@@ -20,15 +20,20 @@ The following image shows the complete pinout of Arduino UNO Board.
 
 | Pin Number | Pin Name | Description | Alternative Functions|
 | ----------- | ----------- | ----------- | ----------- |
-| Header      | Title       | Paragraph   | Text        |
-| Header      | Title       | Paragraph   | Text        |
-| Header      | Title       | Paragraph   | Text        |
-| Header      | Title       | Paragraph   | Text        |
-| Header      | Title       | Paragraph   | Text        |
-| Header      | Title       | Paragraph   | Text        |
-| Header      | Title       | Paragraph   | Text        |
-| Header      | Title       | Paragraph   | Text        |
-| Header      | Title       | Paragraph   | Text        |
-| Header      | Title       | Paragraph   | Text        |
-| Header      | Title       | Paragraph   | Text        |
+| 1           | Title       | Paragraph   | Text        |
+| 2| Title       | Paragraph   | Text        |
+| 3| Title       | Paragraph   | Text        |
+| 4| Title       | Paragraph   | Text        |
+| 5| Title       | Paragraph   | Text        |
+| 6| Title       | Paragraph   | Text        |
+| 7| Title       | Paragraph   | Text        |
+| 8| Title       | Paragraph   | Text        |
+| 9| Title       | Paragraph   | Text        |
+| 10| Title       | Paragraph   | Text        |
+| 11| Title       | Paragraph   | Text        |
+| 11| Title       | Paragraph   | Text        |
+| 11| Title       | Paragraph   | Text        |
+| 11| Title       | Paragraph   | Text        |
+| 11| Title       | Paragraph   | Text        |
+| 11| Title       | Paragraph   | Text        |
 
