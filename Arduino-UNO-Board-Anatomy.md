@@ -54,8 +54,12 @@ The following image shows the complete pinout of Arduino UNO Board.
 | 32| A5       | Analog Input 5	   | Digital IO Pin 19 I2C (SCL)        |
 
 The following table describes the pins of the ICSP Connector.
-
-|||
-|||
-|||
+| NAME| DESCRIPTION|
+| ------ | -------|
+| MISO| Master In Slave Out (Input or Output)|
+| 5V| Supply |
+| SCK| Clock (from Master to Slave) |
+| MOSI| Master Out Slave In (Input or Output) |
+| RESET| Reset (Active LOW) |
+| GND | Ground |
 
