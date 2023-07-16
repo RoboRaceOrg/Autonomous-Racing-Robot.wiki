@@ -1,3 +1,13 @@
+**Arduino Uno** is a popular microcontroller board widely used in the field of electronics and prototyping. One of the first steps in learning Arduino programming is to understand how to control digital pins and interact with the board's built-in components. The built-in LED on the Arduino Uno serves as a simple yet valuable tool for beginners to experiment with basic functionality.
+
+This wiki article provides a comprehensive guide on how to blink the built-in LED on the Arduino Uno using Visual Studio Code, a powerful integrated development environment (IDE). Visual Studio Code offers a user-friendly interface and a range of features that streamline the development process.
+
+By following the step-by-step instructions outlined in this guide, users will learn how to set up Visual Studio Code, configure the Arduino extension, establish a connection with the Arduino Uno board, and upload a simple blinking code. The provided code example will make the LED on pin 13 of the Arduino Uno blink at a regular interval.
+
+Whether you're a beginner taking your first steps in Arduino programming or an experienced user seeking a quick reference for setting up Visual Studio Code, this wiki article aims to simplify the process and help you get started with blinking the built-in LED on the Arduino Uno using Visual Studio Code.
+
+## Step by step instuctions
+
 To blink a light using an Arduino Uno and Visual Studio Code, you'll need to set up the Arduino extension in Visual Studio Code and configure the necessary components. Here's a step-by-step guide:
 
 1. Install Visual Studio Code: Download and install Visual Studio Code from the official website (https://code.visualstudio.com/) if you haven't already.
