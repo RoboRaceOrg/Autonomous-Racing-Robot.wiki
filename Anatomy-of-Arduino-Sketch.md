@@ -50,3 +50,35 @@ void loop() {
 ```
 
 This sketch sets up pin 13 as an output in the setup() function and then turns the LED on and off in the loop() function with a delay of one second between each state change.
+
+
+Here is a flowchart that represents the simple Arduino sketch that blinks an LED connected to pin 13:
+
+```
++----------------+
+| Start          |
++-------+--------+
+        |
+        v
++-------+-----------+
+| setup()           |
+| pinMode(13,OUTPUT)|
++-------+-----------+
+        |
+        v
++-------+--------------+
+| loop()               |
+| digitalWrite(13,HIGH)|
+| delay(1000)          |
+| digitalWrite(13,LOW) |
+| delay(1000)          |
++-------+--------------+
+        |
+        v
++-------+--------+
+| End            |
++----------------+
+
+```
+
+The flowchart shows that the setup() function sets pin 13 as an output using the pinMode() function. The loop() function then turns the LED on and off by setting the pin to HIGH and LOW using the digitalWrite() function, with a delay of 1000 milliseconds (1 second) between each state change.
