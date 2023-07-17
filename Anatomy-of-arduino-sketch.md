@@ -1,6 +1,6 @@
 An Arduino sketch is a program written in the Arduino programming language that runs on an Arduino board. The Arduino programming language is based on C/C++ and provides a simple and easy-to-use interface for interacting with the hardware on the board.
 
-An Arduino sketch consists of two main parts: the setup() function and the loop() function. The setup() function is called once when the sketch starts and is used to initialize variables, pin modes, and other setup tasks. [The loop() function is called repeatedly in an infinite loop and is used to implement the main logic of the sketch](https://docs.arduino.cc/learn/programming/sketches/)[1](https://docs.arduino.cc/learn/programming/sketches/).
+An Arduino sketch consists of two main parts: the setup() function and the loop() function. The setup() function is called once when the sketch starts and is used to initialize variables, pin modes, and other setup tasks. [The loop() function is called repeatedly in an infinite loop and is used to implement the main logic of the sketch](https://docs.arduino.cc/learn/programming/sketches/).
 
 Here is an example of a simple Arduino sketch that blinks an LED connected to pin 13:
 
