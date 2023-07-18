@@ -8,3 +8,5 @@ If you do not have the Arduino IDE 1.8.x installed on your development computer 
 * [Windows](Arduino-IDE-1.8.x-Installation-(Windows))
 
 To check if your development machine is set up correctly you can blink the inbuilt LED by following the instructions on:- [Blinking the Built in LED on Arduino Uno using Arduino IDE 1.8.x page](Blinking-the-Built‐in-LED-on-Arduino-Uno-using-Arduino-IDE-1.8.x)
+
+You will need to understand the basic structure of an Arduino sketch (program), you can find the details on the [Anatomy of Arduino Sketch)] (Anatomy-of-Arduino-Sketch) page
